@@ -1,0 +1,355 @@
+{
+  "comment": "Regenerate with: python3 scripts/lock-skills.py",
+  "generated": "2026-11-24",
+  "references": {
+    "accessibility-checklist.md": {
+      "license": "MIT",
+      "sha256": "sha256:290870b5d6b00d4e359c28c0fb98ea5ac625cd651bde3cbe276d61a39e69d743",
+      "upstream": "addyosmani/agent-skills",
+      "upstream_path": "references/accessibility-checklist.md"
+    },
+    "definition-of-done.md": {
+      "license": "MIT",
+      "sha256": "sha256:d1c75d2ae65d2c7a9cd01f93fa8de63e00e75f2fe5d08be224d576157054dcee",
+      "upstream": "addyosmani/agent-skills",
+      "upstream_path": "references/definition-of-done.md"
+    },
+    "observability-checklist.md": {
+      "license": "MIT",
+      "sha256": "sha256:25fcd0e854596a5ab6f11b002050d245bf78f5ae0fcbd1df699b89451ae0e1e8",
+      "upstream": "addyosmani/agent-skills",
+      "upstream_path": "references/observability-checklist.md"
+    },
+    "orchestration-patterns.md": {
+      "license": "MIT",
+      "sha256": "sha256:61e543d86f19f86b83074f8c1c769455c7085a2c72dd47b1da21a8c63785be4a",
+      "upstream": "addyosmani/agent-skills",
+      "upstream_path": "references/orchestration-patterns.md"
+    },
+    "performance-checklist.md": {
+      "license": "MIT",
+      "sha256": "sha256:ce946457d4a502846e781a2747cf6af50bcc79b1957a66dc024f50557e8982e1",
+      "upstream": "addyosmani/agent-skills",
+      "upstream_path": "references/performance-checklist.md"
+    },
+    "security-checklist.md": {
+      "license": "MIT",
+      "sha256": "sha256:594615c28ae13b90c53bf723aa5d43fd96dc2f0e707b3f56727dc91243a2815a",
+      "upstream": "addyosmani/agent-skills",
+      "upstream_path": "references/security-checklist.md"
+    },
+    "testing-patterns.md": {
+      "license": "MIT",
+      "sha256": "sha256:8607fda9150f639eae3097d322399e08c5978cce56fe3a3c6291553cb89edf88",
+      "upstream": "addyosmani/agent-skills",
+      "upstream_path": "references/testing-patterns.md"
+    }
+  },
+  "skills": {
+    "api-and-interface-design": {
+      "files": {
+        "SKILL.md": "sha256:cc5e2166c484b2c297e8253f56e7525e5031f81d66101ca4e760ef378ea6bad0"
+      },
+      "license": "MIT",
+      "local_patch": false,
+      "upstream": "addyosmani/agent-skills",
+      "upstream_path": "skills/api-and-interface-design"
+    },
+    "browser-testing-with-devtools": {
+      "files": {
+        "SKILL.md": "sha256:e28dd45416e6df93f0db6fffeb3aa2477a0e48a22f8e05fd5bb1892484115bb6"
+      },
+      "license": "MIT",
+      "local_patch": false,
+      "upstream": "addyosmani/agent-skills",
+      "upstream_path": "skills/browser-testing-with-devtools"
+    },
+    "ci-cd-and-automation": {
+      "files": {
+        "SKILL.md": "sha256:1710bed2509331cd2d570ee6effba1a1479f65e6b761b3b765ce343356d9dcf5"
+      },
+      "license": "MIT",
+      "local_patch": false,
+      "upstream": "addyosmani/agent-skills",
+      "upstream_path": "skills/ci-cd-and-automation"
+    },
+    "code-review-and-quality": {
+      "files": {
+        "SKILL.md": "sha256:4699e7a1b4ad2f325a77cad28d9f78ea11fd9f7f0e1e813e0cbbbab4e7964607"
+      },
+      "license": "MIT",
+      "local_patch": false,
+      "upstream": "addyosmani/agent-skills",
+      "upstream_path": "skills/code-review-and-quality"
+    },
+    "debugging-and-error-recovery": {
+      "files": {
+        "SKILL.md": "sha256:95e393819043b50b3ba6f4d89f0fea620d03e560eb52b592b3eb7a41836aaea1"
+      },
+      "license": "MIT",
+      "local_patch": false,
+      "upstream": "addyosmani/agent-skills",
+      "upstream_path": "skills/debugging-and-error-recovery"
+    },
+    "deprecation-and-migration": {
+      "files": {
+        "SKILL.md": "sha256:1896d7db836fc067e2856739664db9ff5bb642526fdff2126d08ec0d588da4b7"
+      },
+      "license": "MIT",
+      "local_patch": false,
+      "upstream": "addyosmani/agent-skills",
+      "upstream_path": "skills/deprecation-and-migration"
+    },
+    "documentation-and-adrs": {
+      "files": {
+        "SKILL.md": "sha256:a55e540b4544237c2d76873965869e2e6add1e7eee935324f194411eee11e096"
+      },
+      "license": "MIT",
+      "local_patch": false,
+      "upstream": "addyosmani/agent-skills",
+      "upstream_path": "skills/documentation-and-adrs"
+    },
+    "doubt-driven-development": {
+      "files": {
+        "SKILL.md": "sha256:7a7d53d9d2b93ca7af8d882718753dc7887716f143e7937ecbc381f26416bda7"
+      },
+      "license": "MIT",
+      "local_patch": false,
+      "upstream": "addyosmani/agent-skills",
+      "upstream_path": "skills/doubt-driven-development"
+    },
+    "find-docs": {
+      "files": {
+        "SKILL.md": "sha256:1688dcf1e2a16ed362a430415236085786a650b342f985d17caadadb6d2487d3"
+      },
+      "license": "MIT",
+      "local_patch": false,
+      "upstream": "upstash/context7",
+      "upstream_path": "skills/find-docs"
+    },
+    "frontend-ui-engineering": {
+      "files": {
+        "SKILL.md": "sha256:5c322ec445ed5a2094617c8c01b4b5b138aaf73fccf5c89ec95081fe4e50923a"
+      },
+      "license": "MIT",
+      "local_patch": false,
+      "upstream": "addyosmani/agent-skills",
+      "upstream_path": "skills/frontend-ui-engineering"
+    },
+    "git-workflow-and-versioning": {
+      "files": {
+        "SKILL.md": "sha256:d77c955f57cfafde73efb7641ed9a478ffaa0f61c0f31bd9fe87317702f1b60d"
+      },
+      "license": "MIT",
+      "local_patch": false,
+      "upstream": "addyosmani/agent-skills",
+      "upstream_path": "skills/git-workflow-and-versioning"
+    },
+    "html-to-svg": {
+      "files": {
+        "SKILL.md": "sha256:61a5346a955f8e9dcdcee5f17d2254db9fbafc3df508685d48370607c777af10",
+        "scripts/extract-svg.py": "sha256:c67f68c8535793d0d40693d28c58bc1bfa926deb375220b981ae9cc0ce33c88c"
+      },
+      "license": "first-party",
+      "local_patch": false,
+      "upstream": "ayat-aboalnaga/micro-skills",
+      "upstream_path": "skills/html-to-svg"
+    },
+    "impeccable": {
+      "files": {
+        "SKILL.md": "sha256:f6f412bd840dd6e96ed94cc4294c9216305b50a0a66fbaeab5f8ddf148d3e85a",
+        "reference/adapt.md": "sha256:5826bb4bca75d7b891bed17ff03bd3b685dff0e4f26d387fa6190d4ba3f065e4",
+        "reference/adapt.native.md": "sha256:acbeecbcbf6558d438ed4aec6b85027d72587bf181b8ae12d4dfbe8dce62e9a5",
+        "reference/android.md": "sha256:058f81f256134841875fd3183e06b37a023de0c877fd2b9eecd97011640791fe",
+        "reference/animate.md": "sha256:94b4ce6299fea93d9f256b2d25705961a76bc5ea940c56db4145686ebc99df1b",
+        "reference/audit.md": "sha256:b037edb616956fea88ff2ddde9d8bdc0202ed53bb8daa93864ca7382b6adb8cf",
+        "reference/audit.native.md": "sha256:33a4ac3906140cfd73f65cd35026867e261adf411da0fc6da95770d9b6edeb81",
+        "reference/bolder.md": "sha256:54ab55cc79d95c839ffc11f0559b74e509746fc82aad86399ac23697dec1331e",
+        "reference/clarify.md": "sha256:6c382f8283756e8a693d832b750f7e4cbff1ca5bdcc3825b2b4ef4da9f21876a",
+        "reference/colorize.md": "sha256:d1fbd55074abb2251bdaa03749d34acc42c38e46e47549f18f5848df57d43c42",
+        "reference/component-review.md": "sha256:3c5dc3e7993388c8a7a6f4992a88b53bc91cd2b511f8d4da72d277664ca61936",
+        "reference/craft-floor.md": "sha256:f204158e35616d8d5f0dad8087ee3f1f91c0fe1337fde6e3cf616a51b496822a",
+        "reference/craft.md": "sha256:9205e222bc6565b37fb504ceec93233c2d2a456802b69d16e6b1c44723907c4c",
+        "reference/critique.md": "sha256:60439b0bde23b17943d7037259fc6a4be854c1396e48dfdf08268b08746ebc56",
+        "reference/degraded/asset-producer.md": "sha256:663e134a066dfe794a53a9968db408bc7fb6c1d2f3d86736aea0fbe138012fb1",
+        "reference/degraded/documenter.md": "sha256:bcc05ea92faebb5c74037a9d4263a5ce9a56f5ab07c8ab3c59ee704d8cade745",
+        "reference/degraded/finish-reviewer.md": "sha256:c33c4cfa7f0ce0bedde80d4fc3b595e747d0e9b43a77f06cacb8e899802f709d",
+        "reference/degraded/manual-edit-applier.md": "sha256:5fae7f8a2fc3ddd49ad0a413446dc44daedef5b6b7de5eb935bd2fbfad646d58",
+        "reference/delight.md": "sha256:56500b1f9d2fcec8324d7f448d813048b5831a46d3feeb1055bd3eb17ec3660f",
+        "reference/distill.md": "sha256:cec606d202d443b40e528ceed4474c9fe1ca78be24e0aa6cbdb4c233c8ec32c0",
+        "reference/doctor.md": "sha256:f3e48472a00f01f2caa2a3b8e5b04366d81c59381ed21db2d98ca86a8e6e6d5a",
+        "reference/document.md": "sha256:5bebeba8ea3583371a1c85db4d6c173603c60cca5a4cc80291703b5295d50db1",
+        "reference/extract.md": "sha256:ad27ebbc89e3327362602757e82ff623ebecd547e0712b07507cdf2078143b92",
+        "reference/generate.md": "sha256:8a5c63fb112c6d4f824d7d05c21ce6128e39414ee0db3348c0ec749aad1422a9",
+        "reference/harden.md": "sha256:035c4b02adc17df27b2b42142368052053bf19675b5e1639dab298dc45e4ebca",
+        "reference/hooks.md": "sha256:557734bc078d2ab4edd3994f1db6f8a27851e45620eda6c0ca321c426b44fabf",
+        "reference/init.md": "sha256:3fc3572e13dd8439cb107c57620bfed1151c7485df7c379f390478a72c5e149c",
+        "reference/ios.md": "sha256:40c87038b5f75147a5952a96237acf312a327bf70c1bcd8e0a5f064625ae9668",
+        "reference/layout.md": "sha256:86d10faab62da852aa1f4304157871545c853da708b6fe61c80aefb552c1f300",
+        "reference/live-setup.md": "sha256:a4cfd2330c8cca94b62986679b3f9e3bb9ada0cb30c2c63c5d19c6039f5a45ae",
+        "reference/live.md": "sha256:5afc2a31a501436c29e694dab41c7cd06aca33c90f3a910573c662b5c0bb4f37",
+        "reference/mode-operate.md": "sha256:7a52dd7a94ee75f6ae89542c86a1b6e1d306812b16e0d9dbf12d4acad44d148b",
+        "reference/mode-persuade.md": "sha256:21e78c8a77badb3f83290cd4577ed3b24bd4dd3b57136d7da75733d4f3ee9ac0",
+        "reference/mode-read.md": "sha256:a569989e6a3d6453b4c45e9474e162a15cc54e11732ac6baa7990a6e7cccc0b5",
+        "reference/new-work.md": "sha256:29ee3bc1ff6003cc2a795359272cf14b7583474b75f3edcb3c145cc2af13ed14",
+        "reference/onboard.md": "sha256:eb713f3d6686bac6431dd874f7b02358b4cf08e879e11bf747d75660dedd685a",
+        "reference/operate.md": "sha256:a9d2203acd45ca33a13d5c68b02b23ed512425ac15f0e8438318ed124b43729d",
+        "reference/optimize.md": "sha256:fb4014a4482231fbbbec71691d94aef854a1ea5380dbd7963074d14a0e579fdb",
+        "reference/overdrive.md": "sha256:a917118e79c5895f904572413283ea7ce3befa75d512bae7daa57aba83fc5f00",
+        "reference/polish.md": "sha256:4b0e2eea17f297daa06b17578131775be099ef43addf91007f4b7e295454f64f",
+        "reference/quieter.md": "sha256:4a8016b32a722b61c34be53a71b1e680fc7eb11ec93da72592a8d300bd2ac215",
+        "reference/region-map.md": "sha256:f5efb1b1dd4cd18e1d4789d7c8e0188f4342b25fffd53af6088ba8b67774fb99",
+        "reference/routing.md": "sha256:1c6258015ed02c522948f8f1a3b6457395a8f7954497b87c1cd83f1791f9f819",
+        "reference/shape.md": "sha256:a55f016c046cb6a27c55bd7f346375aeb506a755c4fbca19a5f92dbd42309c23",
+        "reference/typeset.md": "sha256:e3beebc6ce8a3c44e7c2e1f94b52a5604494d16aa494faa3efa2f507673aff92",
+        "reference/visualize.md": "sha256:d250e823e9a641cace25cabdaa4a67e26bf5e21d90063831684e91aa74bb76e6",
+        "scripts/VERSION": "sha256:7470694a0b5af87394b523c1a640e2ad099efbe0e6d9e6d2f7a70703e4d04457",
+        "scripts/command-metadata.json": "sha256:e8720f3aa41135211cc58cc299a39eeda86c75651f4279cc1ede8db10dcc0584",
+        "scripts/data/font-index-failures.json": "sha256:835f19a0a3812f3652dd6979a2ce5597f654fd01f26e1b420b92d5f42b997ce4",
+        "scripts/data/font-index.json": "sha256:47edbdfaf27073c47033d1ac7dfee881be49e2dcbda7671d1157300481dde6da",
+        "scripts/impeccable": "sha256:f5d9fcd37559ed6af782306f71b7688ad1ec5e1a4f8ae1ef4d3168f42523b1b1",
+        "scripts/impeccable.cmd": "sha256:e0dcc4cd739c8a6ac9e8ce637c216cf8bd4ddae36a8bac458345bdb5a5d7e252",
+        "scripts/live-browser-dom.js": "sha256:4b379aff87ce0f485008a2b6a0dc711d00a869f5cf0ec2459279d6364fbf0c9e",
+        "scripts/live-browser-ignores.js": "sha256:c1cb6877ca99a0c1b38ba0c7d59f32702d3022f6821d8045f7133f7c40b6362f",
+        "scripts/live-browser-session.js": "sha256:2b45c12bef4e25d40b673044c9f124d1da6dfa72ef3f0c09ff30fdb419048e5d",
+        "scripts/live-browser.js": "sha256:0fc9a1c47540fd088a7d917a478bf3341fc477dd3d87489cfc1fdb1009c00b98",
+        "scripts/modern-screenshot.umd.js": "sha256:bb36665889124a0b6e15f16045265737449c3bdcf2712cdb08af3cfa01563e2b"
+      },
+      "license": "Apache-2.0",
+      "local_patch": false,
+      "upstream": "pbakaus/impeccable",
+      "upstream_path": "skills/impeccable"
+    },
+    "incremental-implementation": {
+      "files": {
+        "SKILL.md": "sha256:df66536610071727feae1ca95f3c391c248ad828041750ccd3699cce763aa00b"
+      },
+      "license": "MIT",
+      "local_patch": false,
+      "upstream": "addyosmani/agent-skills",
+      "upstream_path": "skills/incremental-implementation"
+    },
+    "observability-and-instrumentation": {
+      "files": {
+        "SKILL.md": "sha256:e7fcb0820306d46268de9594d676ad98e35040858926c412b7000faa52a61f87"
+      },
+      "license": "MIT",
+      "local_patch": false,
+      "upstream": "addyosmani/agent-skills",
+      "upstream_path": "skills/observability-and-instrumentation"
+    },
+    "performance-optimization": {
+      "files": {
+        "SKILL.md": "sha256:82af71540457cf853893685211f64509cd1e781c0de09d0186f16960f2d6eeba",
+        "references/optimization-patterns.md": "sha256:fbf724076ffb8ac1a28e1a2773c0b550f5361090024b2dd32e5a682c69b7945f"
+      },
+      "license": "MIT",
+      "local_patch": false,
+      "upstream": "addyosmani/agent-skills",
+      "upstream_path": "skills/performance-optimization"
+    },
+    "planning-and-task-breakdown": {
+      "files": {
+        "SKILL.md": "sha256:b38e35d4f6030a11423082679b1c4d0988c91a3569a3434ff0f8b9799657d630"
+      },
+      "license": "MIT",
+      "local_patch": false,
+      "upstream": "addyosmani/agent-skills",
+      "upstream_path": "skills/planning-and-task-breakdown"
+    },
+    "playwright-cli": {
+      "files": {
+        "SKILL.md": "sha256:1c4c34000f6102ee71fe91bf25351a221f7da37f48f2d556e1756f66e17d356f",
+        "references/element-attributes.md": "sha256:bf19aa4671e0a50a0fefa9c790f39124e803060eefe395042b723c29fcb7faa2",
+        "references/playwright-tests.md": "sha256:c5b0719fef2cfdff50bd744051b2f9afc119775db4b48e9b2882c1cf3886797c",
+        "references/pr-attachments.md": "sha256:24b118e74598be72e73e24fe223d295b9099c85b1860a7c8f6e5690c9038fa2a",
+        "references/request-mocking.md": "sha256:54e801c9663fc2b6d68ceb058cb1c360724c2499f42acc7852a68e83e5b5f37c",
+        "references/running-code.md": "sha256:eac97e0b77e723f8b1d7b64f276f92efa72f74453f45a805352d27ea1853a495",
+        "references/session-management.md": "sha256:2f4d953136cbfb998136095c064c38f4223ea049d6e13610e17db078dde8971c",
+        "references/storage-state.md": "sha256:71e90f774b5a7d61367f2336940f30be7c5693d43197b63d1154634b99ae5045",
+        "references/test-generation.md": "sha256:b9c5dda349a469b9abf9f10f3787135e6521f433f5743de399a164e14e76f7ce",
+        "references/tracing.md": "sha256:4e397e16e6bd92d8696cb815c4ee6dc4ce0be1da9e760e261a9c30b44c7857c7",
+        "references/video-recording.md": "sha256:1c800b897824cb54394c34265d8ebffdbb530adfc8d612c5d798b667a1799f48"
+      },
+      "license": "Apache-2.0",
+      "local_patch": false,
+      "upstream": "microsoft/playwright-cli",
+      "upstream_path": "skills/playwright-cli"
+    },
+    "security-and-hardening": {
+      "files": {
+        "SKILL.md": "sha256:f78655c64329b53ee216c9bc1b8c01f6cd40d2e9caad35944f4b0dbed8fd16b7",
+        "references/hardening-patterns.md": "sha256:451abdcef110e61470d8969151986f397b84c6eb2770d7788787b2b857c31e33"
+      },
+      "license": "MIT",
+      "local_patch": false,
+      "upstream": "addyosmani/agent-skills",
+      "upstream_path": "skills/security-and-hardening"
+    },
+    "spec-driven-development": {
+      "files": {
+        "SKILL.md": "sha256:516eaa5fbe8b1dd2e3a675f0a4361443d3828c41aec04750ae4b3143bb4f82ed"
+      },
+      "license": "MIT",
+      "local_patch": false,
+      "upstream": "addyosmani/agent-skills",
+      "upstream_path": "skills/spec-driven-development"
+    },
+    "test-driven-development": {
+      "files": {
+        "SKILL.md": "sha256:24ff76db6227bd74075381f16a5830add333439968f23c3f73987fac2290fe2a"
+      },
+      "license": "MIT",
+      "local_patch": false,
+      "upstream": "addyosmani/agent-skills",
+      "upstream_path": "skills/test-driven-development"
+    },
+    "using-git-worktrees": {
+      "files": {
+        "SKILL.md": "sha256:34af5d69b288028a2305e218eb5ed0ef7ab9108af405788e737ecea71905079a"
+      },
+      "license": "MIT",
+      "local_patch": true,
+      "local_patch_note": "unconditional isolation and the repository's paths replace the upstream consent prompt and .worktrees/ layout",
+      "upstream": "obra/superpowers",
+      "upstream_path": "skills/using-git-worktrees"
+    }
+  },
+  "upstreams": {
+    "addyosmani/agent-skills": {
+      "commit": "8c99fa36d90068c82d547f7c12a9d67a3e95f4ee",
+      "license": "MIT",
+      "url": "https://github.com/addyosmani/agent-skills"
+    },
+    "ayat-aboalnaga/micro-skills": {
+      "commit": "e3448c9b019f445eab81d3d8d415153c20f9bb9d",
+      "license": "first-party",
+      "license_file": false,
+      "url": "https://github.com/ayat-aboalnaga/micro-skills"
+    },
+    "microsoft/playwright-cli": {
+      "commit": "c872a33cec77fa03c28fa7c6d1ad99d15d04ce42",
+      "license": "Apache-2.0",
+      "url": "https://github.com/microsoft/playwright-cli"
+    },
+    "obra/superpowers": {
+      "commit": "8ca22dba9a94f28898bbce59f2537ff4d87c747d",
+      "license": "MIT",
+      "url": "https://github.com/obra/superpowers"
+    },
+    "pbakaus/impeccable": {
+      "excluded": [
+        "scripts/bin"
+      ],
+      "license": "Apache-2.0",
+      "package": "impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "version": "4.7.0"
+    },
+    "upstash/context7": {
+      "commit": "b1e3611e32a8b1369ae526cacdf335ddfd6e5fbb",
+      "license": "MIT",
+      "url": "https://github.com/upstash/context7"
+    }
+  }
+}

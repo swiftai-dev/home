@@ -1,0 +1,125 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "default_agent": "lead-developer",
+  /* All agent roles and the most important per-role config fields users customize per environment.
+     Replace <PLACEHOLDER> values with real model IDs, API keys, etc. */
+  "agents": {
+    "lead-developer": {
+      "model": "<HF_MODEL_ID>",
+      "provider": "<PROVIDER>"
+    },
+    "backend-developer": {
+      "model": "<HF_MODEL_ID>",
+      "provider": "<PROVIDER>"
+    },
+    "designer": {
+      "model": "<MODEL_ID_OR_IMAGE_CAPABLE_MODEL>",
+      "provider": "<PROVIDER>"
+    },
+    "docs-maintainer": {
+      "model": "<MODEL_ID>",
+      "provider": "<PROVIDER>"
+    },
+    "frontend-developer": {
+      "model": "<HF_MODEL_ID>",
+      "provider": "<PROVIDER>"
+    },
+    "content-creator": {
+      "model": "<MODEL_ID>",
+      "provider": "<PROVIDER>"
+    }
+  },
+  "permissions": [
+    {
+      "action": "read",
+      "resource": "./**",
+      "effect": "allow"
+    },
+    {
+      "action": "edit",
+      "resource": "./**",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "./**",
+      "effect": "allow"
+    },
+    {
+      "action": "execute",
+      "resource": "./**",
+      "effect": "ask"
+    },
+    {
+      "action": "external_directory",
+      "resource": "*",
+      "effect": "ask"
+    },
+    {
+      "action": "webfetch",
+      "resource": "*",
+      "effect": "ask"
+    },
+    {
+      "action": "websearch",
+      "resource": "*",
+      "effect": "ask"
+    }
+  ],
+  "policies": [
+    {
+      "action": "skill.use",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "mcp.use",
+      "resource": "*",
+      "effect": "deny"
+    },
+    {
+      "action": "provider.use",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "websearch.use",
+      "resource": "*",
+      "effect": "deny"
+    },
+    {
+      "action": "plugin.use",
+      "resource": "github:obra/superpowers#8ca22dba9a94f28898bbce59f2537ff4d87c747d",
+      "effect": "allow"
+    }
+  ],
+  /* MCP server templates. Copy any block into your local config, enable it (set disabled to false),
+     replace <PLACEHOLDER> values, then remove unused keys (url for local, command for remote). */
+  "mcp": {
+    "servers": {
+      "mcp1": {
+        "type": "<remote|local>",
+        "disabled": true,
+        "url": "<SERVER_URL>"
+      },
+      "mcp2": {
+        "type": "<remote|local>",
+        "disabled": true,
+        "command": ["<CLI_BINARY>", "<ARG1>", "<ARG2>"]
+      },
+      "mcp3": {
+        "type": "<remote|local>",
+        "disabled": true,
+        "url": "<SERVER_URL>"
+      },
+      "mcp4": {
+        "type": "<remote|local>",
+        "disabled": true,
+        "command": ["<CLI_BINARY>", "<ARG1>"]
+      }
+    }
+  },
+  "plugins": [
+    "github:obra/superpowers#8ca22dba9a94f28898bbce59f2537ff4d87c747d"
+  ]
+}
