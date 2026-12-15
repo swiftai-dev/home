@@ -1,8 +1,8 @@
-# {{PROJECT_NAME}} Agent Router
+# SwiftAI home Agent Router
 
-{{PROJECT_DESCRIPTION}}
+This is the home page of SwiftAI, an AI tech development company.
 
-Repository: {{REPOSITORY_URL}}
+Repository: https://github.com/swiftai-dev/home
 
 This repository is provisioned with portable agent instructions. Read this file before acting; it is a
 router, not a manual. The portable instructions live under `.agents/` and `.opencode/`; this file and
