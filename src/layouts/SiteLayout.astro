@@ -1,0 +1,52 @@
+---
+import '../styles/global.css';
+import ArrowIcon from '../components/ArrowIcon.astro';
+import { siteBase } from '../lib/site';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = 'SwiftAI — AI products and technology writing',
+  description = 'Explore SwiftAI products and read updates about AI technology.',
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" type="image/svg+xml" href={`${siteBase}favicon.svg`} />
+    <title>{title}</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href={siteBase} aria-label="SwiftAI home">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M4 12 20 4l16 8-16 8L4 12Z" />
+          <path d="M4 12v16l16 8V20L4 12Z" />
+          <path d="M20 20v16l16-8V12l-16 8Z" />
+          <path d="m12 8 16 8M12 16l16 8" />
+        </svg>
+        <span>SwiftAI</span>
+      </a>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href={`${siteBase}products/`}>Products</a>
+        <a href={`${siteBase}journal/`}>AI Journal</a>
+      </nav>
+    </header>
+    <slot />
+    <footer class="site-footer">
+      <a class="footer-mark" href={siteBase}>SwiftAI</a>
+      <p>AI technology, products, and ideas.</p>
+      <a href={`${siteBase}journal/`}>Read the AI Journal <ArrowIcon /></a>
+    </footer>
+  </body>
+</html>

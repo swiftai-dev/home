@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-16T22:40:36Z",
+  "title": "Design System: SwiftAI",
+  "extensions": {
+    "colorMeta": {
+      "violet": {
+        "role": "primary",
+        "displayName": "Signal Violet",
+        "canonical": "#5423a8",
+        "tonalRamp": ["#0f002a", "#2c0163", "#4b149d", "#693fc3", "#8964ea", "#a990ff", "#cabffe", "#eeecff"]
+      },
+      "violet-deep": {
+        "role": "secondary",
+        "displayName": "Deep Signal Violet",
+        "canonical": "#321069",
+        "tonalRamp": ["#0f002a", "#2c0561", "#472c84", "#664ea8", "#8670ce", "#a893f4", "#cabffe", "#efecff"]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Sheet White",
+        "canonical": "#fff",
+        "tonalRamp": ["#0b0b0b", "#252525", "#424242", "#616161", "#828282", "#a5a5a5", "#c9c9c9", "#eeeeee"]
+      },
+      "paper-tint": {
+        "role": "neutral",
+        "displayName": "Folded Paper",
+        "canonical": "#f7f4ff",
+        "tonalRamp": ["#0c0a11", "#26242b", "#434049", "#625f69", "#83818a", "#a6a3ad", "#cac7d2", "#efecf7"]
+      },
+      "lilac": {
+        "role": "neutral",
+        "displayName": "Quiet Lilac",
+        "canonical": "#eae2fb",
+        "tonalRamp": ["#0e0717", "#282133", "#453e52", "#645d72", "#857e94", "#a8a1b8", "#ccc4dd", "#f1ebff"]
+      },
+      "crease": {
+        "role": "neutral",
+        "displayName": "Crease Lilac",
+        "canonical": "#c6b4eb",
+        "tonalRamp": ["#110026", "#2b1a45", "#483766", "#685788", "#8978ab", "#ac9ad0", "#d0bef6", "#f1ebff"]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Fold Ink",
+        "canonical": "#211a2d",
+        "tonalRamp": ["#0e0718", "#282134", "#453e53", "#645d73", "#867e96", "#a8a0b9", "#cdc4de", "#f1ebff"]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Grape",
+        "canonical": "#564d63",
+        "tonalRamp": ["#0f0718", "#292034", "#463d52", "#655c73", "#877d95", "#aaa0b9", "#cec4de", "#f2eaff"]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Crease Line",
+        "canonical": "#ded8e8",
+        "tonalRamp": ["#0d0913", "#27222e", "#443f4c", "#645e6c", "#857f8e", "#a8a2b1", "#ccc6d6", "#f1ebfb"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Expressive home and page headlines."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Product descriptions and editorial reading."
+      },
+      "label": {
+        "displayName": "Fold Identifier",
+        "purpose": "Short uppercase identifiers on folded planes."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "action-hover",
+        "value": "transform: translateY(-2px); transition: 240ms",
+        "purpose": "A restrained lift on primary and light action hover."
+      },
+      {
+        "name": "plane-color",
+        "value": "background-color transition: 180ms",
+        "purpose": "Clarify the hover state of a navigable fold plane."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stacked-fold",
+        "value": "760px"
+      },
+      {
+        "name": "compact-header",
+        "value": "380px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Action",
+      "kind": "custom",
+      "refersTo": "primary-action",
+      "description": "A high-contrast text action for the primary route.",
+      "html": "<a class=\"ds-action\" href=\"#\">Explore products <svg viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M3 8h10m0 0-5-5m5 5-5 5\"/></svg></a>",
+      "css": ".ds-action { display: inline-flex; align-items: center; justify-content: center; gap: 1.3rem; min-height: 3.25rem; padding: 0.8rem 1.15rem; color: var(--paper); background: var(--violet); font: 650 1rem/1.55 'Figtree Variable', 'Segoe UI', sans-serif; text-decoration: none; transition: background-color 160ms ease, transform 240ms ease; } .ds-action svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; } .ds-action:hover { background: var(--violet-deep); transform: translateY(-2px); } .ds-action:focus-visible { outline: 3px solid #6b35c3; outline-offset: 4px; }"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": "text-link",
+      "description": "A quiet secondary route with a consistent directional cue.",
+      "html": "<a class=\"ds-text-link\" href=\"#\">Read the AI journal <svg viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M3 8h10m0 0-5-5m5 5-5 5\"/></svg></a>",
+      "css": ".ds-text-link { color: var(--violet-deep); font: 650 1rem/1.55 'Figtree Variable', 'Segoe UI', sans-serif; text-decoration-color: var(--crease); text-underline-offset: 0.22em; } .ds-text-link svg { display: inline-block; width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; vertical-align: -0.15em; } .ds-text-link:hover { text-decoration-color: currentColor; } .ds-text-link:focus-visible { outline: 3px solid #6b35c3; outline-offset: 4px; }"
+    },
+    {
+      "name": "Active Fold Plane",
+      "kind": "card",
+      "refersTo": "fold-plane-active",
+      "description": "A full navigation plane that gives the products route its own structural fold.",
+      "html": "<a class=\"ds-fold\" href=\"#\"><span class=\"ds-fold-id\">FOLD 01</span><span class=\"ds-fold-title\">Products</span><span class=\"ds-fold-copy\">Free and paid products from SwiftAI.</span><span class=\"ds-fold-link\">Browse the collection <svg viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M3 8h10m0 0-5-5m5 5-5 5\"/></svg></span><span class=\"ds-fold-corner\" aria-hidden=\"true\"></span></a>",
+      "css": ".ds-fold { position: relative; display: flex; min-height: 16rem; flex-direction: column; align-items: flex-start; justify-content: flex-end; overflow: hidden; padding: 2.5rem; color: var(--paper); background: var(--violet); text-decoration: none; transition: background-color 180ms ease; } .ds-fold:hover { background: var(--violet-deep); } .ds-fold:focus-visible { outline: 3px solid #6b35c3; outline-offset: 4px; } .ds-fold-id { position: absolute; top: 2.5rem; left: 2.5rem; color: #eee5ff; font: 680 0.72rem/1.3 'Figtree Variable', 'Segoe UI', sans-serif; letter-spacing: 0.13em; } .ds-fold-title { margin-top: 1.25rem; font: 650 2.5rem/1.05 'Figtree Variable', 'Segoe UI', sans-serif; letter-spacing: -0.06em; } .ds-fold-copy { margin-top: 0.65rem; opacity: 0.9; } .ds-fold-link { display: inline-flex; align-items: center; gap: 0.8rem; margin-top: 1.35rem; font-weight: 650; text-decoration: underline; text-underline-offset: 0.25em; } .ds-fold-link svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; } .ds-fold-corner { position: absolute; top: 0; right: 0; width: 2.5rem; aspect-ratio: 1; background: var(--lilac); clip-path: polygon(0 0, 100% 0, 100% 100%); opacity: 0.82; }"
+    },
+    {
+      "name": "Primary Navigation",
+      "kind": "nav",
+      "refersTo": "primary-navigation",
+      "description": "Two plain-text product and editorial destinations in the masthead.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Main navigation\"><a href=\"#\">Products</a><a href=\"#\">AI Journal</a></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; gap: clamp(1.25rem, 4vw, 3rem); } .ds-nav a { color: var(--ink); font: 620 0.94rem/1.55 'Figtree Variable', 'Segoe UI', sans-serif; text-decoration: none; } .ds-nav a:hover { color: var(--violet); text-decoration: underline; } .ds-nav a:focus-visible { outline: 3px solid #6b35c3; outline-offset: 4px; }"
+    },
+    {
+      "name": "SwiftAI Wordmark",
+      "kind": "custom",
+      "description": "A compact geometric mark and name that return visitors to the home page.",
+      "html": "<a class=\"ds-wordmark\" href=\"#\" aria-label=\"SwiftAI home\"><svg viewBox=\"0 0 40 40\" aria-hidden=\"true\"><path d=\"M4 12 20 4l16 8-16 8L4 12Z\"/><path d=\"M4 12v16l16 8V20L4 12Z\"/><path d=\"M20 20v16l16-8V12l-16 8Z\"/><path d=\"m12 8 16 8M12 16l16 8\"/></svg><span>SwiftAI</span></a>",
+      "css": ".ds-wordmark { display: inline-flex; align-items: center; gap: 0.65rem; color: var(--violet-deep); font: 720 1.25rem/1.2 'Figtree Variable', 'Segoe UI', sans-serif; letter-spacing: -0.045em; text-decoration: none; } .ds-wordmark svg { width: 2rem; height: 2rem; fill: var(--violet); stroke: var(--paper); stroke-linejoin: round; stroke-width: 0.75; } .ds-wordmark:focus-visible { outline: 3px solid #6b35c3; outline-offset: 4px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Open Signal",
+    "overview": "Each folded plane is a clear signal toward a real next step: exploring products or reading the AI journal. Paper-white fields, measured violet creases, and direct Figtree typography make the site feel editorial, precise, and optimistic without relying on generic startup patterns.\n\nThe visual language is structural rather than ornamental. Content stays factual, and empty product or journal collections remain explicit until approved material is available.",
+    "keyCharacteristics": [
+      "Connected folded planes guide visitors to distinct destinations.",
+      "Violet carries the primary action; paper and lilac organize quiet surfaces.",
+      "Navigation and calls to action use clear text with a consistent drawn arrow.",
+      "Geometric details reinforce structure instead of imitating physical texture."
+    ],
+    "rules": [
+      {
+        "name": "The Violet Signal Rule",
+        "body": "Reserve the strongest violet for an action or an active plane; use pale lilac and thin crease lines to carry secondary structure.",
+        "section": "colors"
+      },
+      {
+        "name": "The Direct Headline Rule",
+        "body": "Let the heading carry the hierarchy; do not add an eyebrow above it.",
+        "section": "typography"
+      },
+      {
+        "name": "The Structural Depth Rule",
+        "body": "Use color planes and crease lines for separation; do not add shadows to suggest a physical sheet.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Action Cue Rule",
+        "body": "Keep arrow marks as decorative inline SVGs beside descriptive link text; the link's words remain its accessible name.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "Do keep product and journal paths equally discoverable from the home fold.",
+      "Do preserve the empty state until reviewed content is published.",
+      "Do use the shared Figtree family, violet palette, and crease-line geometry.",
+      "Do keep every action keyboard reachable with a visible focus outline."
+    ],
+    "donts": [
+      "Don't invent products, articles, customers, testimonials, or performance claims.",
+      "Don't add an eyebrow above a heading or replace the fold with equal-size generic cards.",
+      "Don't use gradients, drop shadows, or faux paper textures as decoration.",
+      "Don't use text glyphs as icons; use the shared drawn SVG arrow."
+    ]
+  }
+}

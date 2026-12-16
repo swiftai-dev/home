@@ -1,0 +1,35 @@
+---
+import { getCollection } from 'astro:content';
+import ArrowIcon from '../../components/ArrowIcon.astro';
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import { siteBase } from '../../lib/site';
+const posts = (await getCollection('journal', ({ data }) => !data.draft))
+  .sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
+---
+
+<SiteLayout title="AI Journal — SwiftAI" description="Updates and writing on AI technology from SwiftAI.">
+  <main id="main" class="page-width collection-page">
+    <h1>AI Journal</h1>
+    <p class="collection-intro">Notes and updates on AI technology.</p>
+    {posts.length ? (
+      <ul class="journal-list journal-list-light">
+        {posts.map((post) => (
+          <li>
+            <a href={`${siteBase}journal/${post.id}/`}>
+              <time datetime={post.data.pubDate.toISOString()}>
+                {post.data.pubDate.toLocaleDateString('en', { year: 'numeric', month: 'long', day: 'numeric' })}
+              </time>
+              <span class="post-list-copy">
+                <strong>{post.data.title}</strong>
+                <span>{post.data.description}</span>
+              </span>
+              <span class="journal-arrow"><ArrowIcon /></span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    ) : (
+      <p class="empty-note">No journal posts are published yet.</p>
+    )}
+  </main>
+</SiteLayout>

@@ -28,5 +28,17 @@
     "status": "not_started",
     "evidence": null
   },
-  "items": []
+  "items": [
+    {
+      "id": "swiftai-astro-homepage",
+      "priority": "p1",
+      "area": "website",
+      "title": "Visitors can discover SwiftAI's products and AI technology updates on a responsive Astro homepage",
+      "verification": "npm run build",
+      "status": "in_progress",
+      "evidence": null,
+      "issue": 1,
+      "note": "The build and browser checks pass; live GitHub Pages deployment verification awaits merge to main."
+    }
+  ]
 }
