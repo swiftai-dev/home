@@ -1,0 +1,26 @@
+---
+import { getCollection, render } from 'astro:content';
+import ArrowIcon from '../../components/ArrowIcon.astro';
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import { siteBase } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const products = await getCollection('products', ({ data }) => !data.draft);
+  return products.map((product) => ({
+    params: { slug: product.id },
+    props: { product },
+  }));
+}
+
+const { product } = Astro.props;
+const { Content } = await render(product);
+---
+
+<SiteLayout title={`${product.data.title} — SwiftAI`} description={product.data.description}>
+  <main id="main" class="page-width article-page">
+    <a class="text-link back-link" href={`${siteBase}products/`}><ArrowIcon direction="back" /> All products</a>
+    <h1>{product.data.title}</h1>
+    <p class="article-deck">{product.data.description}</p>
+    <article class="prose"><Content /></article>
+  </main>
+</SiteLayout>

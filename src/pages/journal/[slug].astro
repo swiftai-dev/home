@@ -1,0 +1,29 @@
+---
+import { getCollection, render } from 'astro:content';
+import ArrowIcon from '../../components/ArrowIcon.astro';
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import { siteBase } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('journal', ({ data }) => !data.draft);
+  return posts.map((post) => ({
+    params: { slug: post.id },
+    props: { post },
+  }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+---
+
+<SiteLayout title={`${post.data.title} — SwiftAI`} description={post.data.description}>
+  <main id="main" class="page-width article-page">
+    <a class="text-link back-link" href={`${siteBase}journal/`}><ArrowIcon direction="back" /> All journal posts</a>
+    <h1>{post.data.title}</h1>
+    <p class="article-deck">{post.data.description}</p>
+    <time class="article-date" datetime={post.data.pubDate.toISOString()}>
+      {post.data.pubDate.toLocaleDateString('en', { year: 'numeric', month: 'long', day: 'numeric' })}
+    </time>
+    <article class="prose"><Content /></article>
+  </main>
+</SiteLayout>

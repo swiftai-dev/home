@@ -1,0 +1,16 @@
+---
+interface Props {
+  direction?: 'forward' | 'back';
+}
+
+const { direction = 'forward' } = Astro.props;
+---
+
+<svg
+  class={`arrow-icon${direction === 'back' ? ' arrow-icon-back' : ''}`}
+  viewBox="0 0 16 16"
+  aria-hidden="true"
+  focusable="false"
+>
+  <path d="M3 8h10m0 0-5-5m5 5-5 5" />
+</svg>
